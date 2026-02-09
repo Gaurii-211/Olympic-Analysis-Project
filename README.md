@@ -1,6 +1,6 @@
 # Olympic Analysis 🏅
 
-An interactive Streamlit web application for exploring and analyzing Olympic Games data from 1896 onwards. This project provides comprehensive insights into medal tallies, athlete performance, country statistics, and historical Olympic trends.
+An interactive Streamlit web application for exploring and analyzing Olympic Games data from 1896 onwards till 2016. This project provides comprehensive insights into medal tallies, athlete performance, country statistics, and historical Olympic trends.
 
 ## Features
 
